@@ -24,13 +24,7 @@ Proceso
 Prestar: valida los campos, calcula y muestra la fecha límite y bloquea los datos del préstamo.
 Devolver: verifica que exista un préstamo, valida la fecha de devolución, pide confirmación (Sí/No), calcula los días de retraso y la mora, la suma al acumulador y desbloquea los campos.
 Salir: pregunta con Sí/No antes de cerrar la aplicación.
-Fórmulas:
-```
-fechaLimite  = fechaPrestamo + dias
-diasRetraso  = max(0, fechaDevolucion - fechaLimite)
-mora         = diasRetraso * 25
-moraAcumulada += mora
-```
+
 Mensajes de alerta (MessageBox)
 Tipo	Cuándo aparece
 Error	Hay campos inválidos
